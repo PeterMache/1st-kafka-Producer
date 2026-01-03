@@ -19,7 +19,7 @@ public class KafkaProducerConfig {
     @Bean
     public NewTopic createTopic(){
         //for creating a topic via the code/config
-        return new NewTopic("javatechie-demo", 3, (short) 1);
+        return new NewTopic("javatechie-demo1", 3, (short) 1);
     }
 
 
